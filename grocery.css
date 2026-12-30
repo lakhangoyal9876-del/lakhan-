@@ -1,0 +1,156 @@
+/* A simple style sheet for the Green Basket grocery page */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #26352b;
+  background-color: #f7faf5;
+  line-height: 1.6;
+}
+
+header {
+  padding: 28px 16px;
+  text-align: center;
+  color: white;
+  background-color: #32834a;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+header p {
+  margin: 4px 0 0;
+}
+
+nav {
+  padding: 12px;
+  text-align: center;
+  background-color: #24683a;
+}
+
+nav a {
+  display: inline-block;
+  margin: 4px 12px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 24px auto;
+}
+
+.welcome {
+  padding: 36px 20px;
+  text-align: center;
+  background-color: #e4f3df;
+  border-radius: 10px;
+}
+
+.welcome h2 {
+  margin-top: 0;
+  color: #24683a;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  color: white;
+  text-decoration: none;
+  background-color: #32834a;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background-color: #24683a;
+}
+
+.section-title {
+  margin-top: 34px;
+  text-align: center;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+
+.product-card {
+  width: 220px;
+  padding: 18px;
+  text-align: center;
+  background-color: white;
+  border: 1px solid #dce8d8;
+  border-radius: 8px;
+}
+
+.product-picture {
+  padding: 12px;
+  font-size: 3rem;
+  background-color: #f0f7ed;
+  border-radius: 6px;
+}
+
+.product-card h3 {
+  margin-bottom: 4px;
+}
+
+.product-card p {
+  margin: 4px 0 10px;
+  color: #627064;
+}
+
+.product-card strong {
+  color: #24683a;
+}
+
+.about,
+.contact {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #e4f3df;
+  border-radius: 8px;
+}
+
+.about h2,
+.contact h2 {
+  margin-top: 0;
+  color: #24683a;
+}
+
+footer {
+  margin-top: 36px;
+  padding: 14px;
+  text-align: center;
+  color: white;
+  background-color: #24683a;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Stack the menu links neatly on smaller screens */
+@media (max-width: 500px) {
+  nav a {
+    margin: 4px 7px;
+  }
+
+  .product-card {
+    width: 100%;
+  }
+}
